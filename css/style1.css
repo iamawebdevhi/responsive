@@ -1,0 +1,22 @@
+body{
+    background-color:blue;
+}
+
+@media (max-width:75rem) and (min-width:36rem) {
+    body {
+        background-color:purple;
+    }
+}
+
+@media (max-width:87.5rem) and (min-width:75rem) {
+    body {
+        background-color:white;
+    }
+}
+
+@media (max-width:36rem) {
+    body {
+        background-color:yellow;
+    }
+}
+
