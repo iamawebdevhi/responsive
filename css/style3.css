@@ -1,6 +1,10 @@
 .nav-desktop {
     display:block;
 }
+.nav-mobile {
+    transform:translateX(-150%);
+    transition:transform .5 ease;
+}
 @media (max-width:40rem) {
     .nav-desktop {
         display:none;
